@@ -1,0 +1,325 @@
+* ===========================
+   Google Font
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+    line-height:1.7;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#ffffff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#2563eb;
+}
+
+/* ===========================
+   Hero
+=========================== */
+
+.hero-section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    color:white;
+    padding:30px;
+}
+
+.hero-section h1{
+    font-size:60px;
+}
+
+.highlight{
+    color:#fde047;
+}
+
+.hero-section p{
+    margin-top:20px;
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:14px 35px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e2e8f0;
+    transform:translateY(-5px);
+}
+
+/* ===========================
+   Sections
+=========================== */
+
+section{
+    padding:90px 10%;
+}
+
+section h2{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:40px;
+    font-size:36px;
+}
+
+/* ===========================
+   About
+=========================== */
+
+.about-section p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    color:#475569;
+}
+
+/* ===========================
+   Projects
+=========================== */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   Skills
+=========================== */
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+}
+
+.skill-card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.skill-card ul{
+    list-style:none;
+}
+
+.skill-card li{
+    padding:8px 0;
+}
+
+/* ===========================
+   Achievements
+=========================== */
+
+.achievement-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.achievement-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.achievement-card:hover{
+    transform:translateY(-8px);
+}
+
+.achievement-card h3{
+    color:#2563eb;
+    margin-bottom:12px;
+}
+
+/* ===========================
+   Contact
+=========================== */
+
+.contact-section{
+    text-align:center;
+}
+
+.contact-info{
+    margin-top:30px;
+}
+
+.contact-info p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.contact-info a{
+    text-decoration:none;
+    color:#2563eb;
+}
+
+.contact-info a:hover{
+    text-decoration:underline;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.footer{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.footer-links{
+    margin-bottom:20px;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:#38bdf8;
+}
+
+.copyright{
+    font-size:15px;
+    color:#cbd5e1;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+}
+
+::-webkit-scrollbar-track{
+    background:#e2e8f0;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    padding:15px;
+}
+
+.nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+    gap:15px;
+}
+
+.hero-section h1{
+    font-size:40px;
+}
+
+.hero-section p{
+    font-size:18px;
+}
+
+section{
+    padding:70px 8%;
+}
+
+}
